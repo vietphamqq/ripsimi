@@ -57,11 +57,8 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .hero .ghost{position:absolute;top:-90px;left:50%;width:min(420px,95%);transform:translateX(-50%);opacity:.06;pointer-events:none}
 .mark{width:84px;height:auto}
 .word{font-family:var(--brand);font-weight:400;font-size:2.2rem;line-height:1;letter-spacing:.42em;margin:14px 0 0 .42em}
-/* chosen wordmark (font option 09): each I is drawn as a curled rose-gold lash */
-.word .li{position:relative;color:transparent}
-.word .li::after{content:"";position:absolute;left:calc(50% - .14em);bottom:.02em;width:.26em;height:.86em;transform:translateX(-50%);
-  background:var(--gold);-webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 30'><path d='M3.6 30Q3.8 14 9.4 .6Q5.6 14 6.2 30Z'/></svg>") center/contain no-repeat;
-  mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 30'><path d='M3.6 30Q3.8 14 9.4 .6Q5.6 14 6.2 30Z'/></svg>") center/contain no-repeat}
+/* chosen wordmark (font option 09): each I is a curled rose-gold lash, exactly cap height (.7em) and as wide as Jost's I (.245em) */
+.word .li{display:inline-block;width:.245em;height:.7em;margin-right:.42em;vertical-align:baseline;background:var(--gold);-webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 30'><path d='M3.2 30Q3.6 14 9.4 .6Q5.8 14 6.8 30Z'/></svg>") center bottom/contain no-repeat;mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 30'><path d='M3.2 30Q3.6 14 9.4 .6Q5.8 14 6.8 30Z'/></svg>") center bottom/contain no-repeat}
 .tag{display:flex;align-items:center;gap:12px;font-family:var(--brand);font-size:.7rem;font-weight:500;letter-spacing:.34em;color:var(--gold);text-transform:uppercase}
 .tag::before,.tag::after{content:"";width:26px;height:1px;background:var(--gold);opacity:.7}
 .welcome{margin-top:14px;font-family:var(--serif);font-size:1.45rem;font-style:italic;line-height:1.3;max-width:34ch}
@@ -167,7 +164,7 @@ footer svg{width:28px;height:auto;opacity:.8}
   <header class="hero">
     <svg class="ghost" viewBox="0 0 80 80" aria-hidden="true"><use href="#ripsimi-mark"/></svg>
     <svg class="mark" viewBox="0 0 80 80" role="img" aria-label="Ripsimi"><use href="#ripsimi-mark"/></svg>
-    <div class="word" aria-label="RIPSIMI">R<span class="li" aria-hidden="true">I</span>PS<span class="li" aria-hidden="true">I</span>M<span class="li" aria-hidden="true">I</span></div>
+    <div class="word" aria-label="RIPSIMI">R<span class="li" aria-hidden="true"></span>PS<span class="li" aria-hidden="true"></span>M<span class="li" aria-hidden="true"></span></div>
     <div class="tag">Lash Studio · by Thao</div>
     <p class="welcome" data-t="welcome"></p>
     <p class="welcome-sub" data-t="welcomeSub"></p>
