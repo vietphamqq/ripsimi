@@ -56,9 +56,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .hero{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding-block:6px 4px}
 .hero .ghost{position:absolute;top:-90px;left:50%;width:min(420px,95%);transform:translateX(-50%);opacity:.06;pointer-events:none}
 .mark{width:84px;height:auto}
-.word{font-family:var(--brand);font-weight:400;font-size:2.2rem;line-height:1;letter-spacing:.42em;margin:14px 0 0 .42em}
-/* chosen wordmark (font option 09): each I is a curled rose-gold lash, exactly cap height (.7em) and as wide as Jost's I (.245em) */
-.word .li{display:inline-block;width:.245em;height:.7em;margin-right:.42em;vertical-align:baseline;background:var(--gold);-webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 30'><path d='M3.2 30Q3.6 14 9.4 .6Q5.8 14 6.8 30Z'/></svg>") center bottom/contain no-repeat;mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 30'><path d='M3.2 30Q3.6 14 9.4 .6Q5.8 14 6.8 30Z'/></svg>") center bottom/contain no-repeat}
+.word{display:block;height:1.95rem;width:auto;max-width:100%;margin-top:16px;overflow:visible}
 .tag{display:flex;align-items:center;gap:12px;font-family:var(--brand);font-size:.7rem;font-weight:500;letter-spacing:.34em;color:var(--gold);text-transform:uppercase}
 .tag::before,.tag::after{content:"";width:26px;height:1px;background:var(--gold);opacity:.7}
 .welcome{margin-top:14px;font-family:var(--serif);font-size:1.45rem;font-style:italic;line-height:1.3;max-width:34ch}
@@ -128,7 +126,7 @@ footer svg{width:28px;height:auto;opacity:.8}
   padding:12px max(16px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
 .bar a{display:flex;justify-content:center;align-items:center;gap:10px;max-width:580px;margin:0 auto;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:500;padding:15px;border-radius:14px}
 .bar a svg{width:20px;height:20px}
-@media (max-width:400px){ .glance{grid-template-columns:1fr} .word{font-size:1.9rem} }
+@media (max-width:400px){ .glance{grid-template-columns:1fr} .word{height:1.7rem} }
 @media (prefers-reduced-motion:reduce){ .track .dot{transition:none} }
 </style>
 
@@ -164,7 +162,8 @@ footer svg{width:28px;height:auto;opacity:.8}
   <header class="hero">
     <svg class="ghost" viewBox="0 0 80 80" aria-hidden="true"><use href="#ripsimi-mark"/></svg>
     <svg class="mark" viewBox="0 0 80 80" role="img" aria-label="Ripsimi"><use href="#ripsimi-mark"/></svg>
-    <div class="word" aria-label="RIPSIMI">R<span class="li" aria-hidden="true"></span>PS<span class="li" aria-hidden="true"></span>M<span class="li" aria-hidden="true"></span></div>
+    <!-- wordmark: outlined from Jost by brand/make_logo.py so every browser draws it identically -->
+    <svg class="word" viewBox="0 11 253.72 35" role="img" aria-label="RIPSIMI"><g transform="translate(1 44)"><path fill="var(--ink)" d="M9.02 -15.18 19.58 0H24.2L13.2 -15.18ZM3.52 -30.8V0H7.26V-30.8ZM5.59 -27.5H11.88Q13.86 -27.5 15.38 -26.8Q16.9 -26.09 17.75 -24.77Q18.61 -23.45 18.61 -21.56Q18.61 -19.67 17.75 -18.35Q16.9 -17.03 15.38 -16.32Q13.86 -15.62 11.88 -15.62H5.59V-12.32H11.88Q14.87 -12.32 17.23 -13.44Q19.58 -14.56 20.97 -16.65Q22.35 -18.74 22.35 -21.56Q22.35 -24.42 20.97 -26.49Q19.58 -28.56 17.23 -29.68Q14.87 -30.8 11.88 -30.8H5.59ZM75.9 -30.8V0H79.64V-30.8ZM77.97 -27.28H84.26Q87.25 -27.28 89.12 -25.85Q90.99 -24.42 90.99 -21.56Q90.99 -18.74 89.12 -17.29Q87.25 -15.84 84.26 -15.84H77.97V-12.32H84.26Q87.25 -12.32 89.61 -13.44Q91.96 -14.56 93.35 -16.65Q94.73 -18.74 94.73 -21.56Q94.73 -24.42 93.35 -26.49Q91.96 -28.56 89.61 -29.68Q87.25 -30.8 84.26 -30.8H77.97ZM119.64 -9.33 116.64 -7.3Q117.66 -5.28 119.26 -3.5Q120.87 -1.72 123 -0.64Q125.14 0.44 127.64 0.44Q129.49 0.44 131.19 -0.18Q132.88 -0.79 134.22 -1.94Q135.56 -3.08 136.33 -4.71Q137.1 -6.34 137.1 -8.36Q137.1 -10.47 136.36 -11.99Q135.61 -13.51 134.44 -14.59Q133.28 -15.66 131.91 -16.37Q130.55 -17.07 129.32 -17.51Q126.63 -18.44 125.07 -19.38Q123.51 -20.33 122.85 -21.41Q122.19 -22.48 122.19 -23.76Q122.19 -25.26 123.33 -26.47Q124.48 -27.68 126.98 -27.68Q128.79 -27.68 130.04 -26.97Q131.3 -26.27 132.18 -25.17Q133.06 -24.07 133.63 -22.92L136.84 -24.77Q136.09 -26.4 134.77 -27.87Q133.45 -29.35 131.58 -30.29Q129.71 -31.24 127.2 -31.24Q124.61 -31.24 122.58 -30.21Q120.56 -29.17 119.42 -27.37Q118.27 -25.56 118.27 -23.28Q118.27 -21.16 119.09 -19.71Q119.9 -18.26 121.18 -17.27Q122.45 -16.28 123.86 -15.64Q125.27 -15 126.41 -14.61Q128.17 -13.99 129.73 -13.22Q131.3 -12.45 132.26 -11.22Q133.23 -9.99 133.23 -7.92Q133.23 -5.81 131.74 -4.44Q130.24 -3.08 127.78 -3.08Q125.93 -3.08 124.48 -3.87Q123.02 -4.66 121.86 -6.07Q120.69 -7.48 119.64 -9.33ZM194.61 -20.81 204.64 -2.86 214.68 -20.81 216.96 0H220.7L216.96 -32.34L204.64 -10.03L192.32 -32.34L188.58 0H192.32Z"/><path fill="var(--gold)" d="M46.66 0Q47.07 -16.43 53.02 -30.18Q49.33 -16.43 50.36 0ZM161.11 0Q161.52 -16.43 167.46 -30.18Q163.77 -16.43 164.8 0ZM244.49 0Q244.9 -16.43 250.84 -30.18Q247.15 -16.43 248.18 0Z"/></g></svg>
     <div class="tag">Lash Studio · by Thao</div>
     <p class="welcome" data-t="welcome"></p>
     <p class="welcome-sub" data-t="welcomeSub"></p>
