@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ripsimi Aftercare</title>
+<meta name="description" content="Ripsimi Lash Studio by Thao – hướng dẫn chăm sóc mi / lash aftercare / ripsien jälkihoito">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Be+Vietnam+Pro:wght@300;400;500;600&family=Jost:wght@400;500&display=swap">
+<meta name="theme-color" content="#3b1f2f">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta property="og:title" content="Ripsimi Lash Studio by Thao">
+<meta property="og:description" content="Hướng dẫn chăm sóc mi sau khi nối · Lash aftercare · Ripsien jälkihoito">
+<meta property="og:image" content="https://vietphamqq.github.io/ripsimi/og.png">
+<meta property="og:url" content="https://vietphamqq.github.io/ripsimi/">
+<meta property="og:type" content="website">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<style>
+/* Layout: brand hero; "my lash timeline" tool; do/don't at a glance; phased steps with pictograms; warning; contact; frosted booking bar */
+:root{
+  --ground:#f4ebe7; --glow-a:#f9dfe0; --glow-b:#efe2d3; --paper:#fffcfa; --ink:#3b1f2f; --muted:#7a6670;
+  --line:#ead9d6; --gold:#a8705f; --gold-soft:#f3e3dc; --tint:#f7eeea; --ok:#3f7a5a; --ok-soft:#e5f0e8; --no:#a3404a; --no-soft:#f7e3e3;
+  --warn-bg:#fbf1ea; --warn:#8a4b2b; --bar:rgba(255,252,250,.84);
+  --serif:"Cormorant Garamond", "Didot", Georgia, serif;
+  --sans:"Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --brand:"Jost", "Futura", "Century Gothic", var(--sans);
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --ground:#1a1116; --glow-a:#3a1f2c; --glow-b:#2b2019; --paper:#221820; --ink:#f4e9ed; --muted:#bfa9b2;
+  --line:#3b2c34; --gold:#d8a796; --gold-soft:#36262a; --tint:#2a1e25; --ok:#8fcfa8; --ok-soft:#1f3328; --no:#f09aa2; --no-soft:#3a2026;
+  --warn-bg:#33241d; --warn:#f0c2a2; --bar:rgba(34,24,32,.86); color-scheme:dark }}
+:root[data-theme="dark"]{
+  --ground:#1a1116; --glow-a:#3a1f2c; --glow-b:#2b2019; --paper:#221820; --ink:#f4e9ed; --muted:#bfa9b2;
+  --line:#3b2c34; --gold:#d8a796; --gold-soft:#36262a; --tint:#2a1e25; --ok:#8fcfa8; --ok-soft:#1f3328; --no:#f09aa2; --no-soft:#3a2026;
+  --warn-bg:#33241d; --warn:#f0c2a2; --bar:rgba(34,24,32,.86); color-scheme:dark }
+body{margin:0;min-height:100%;color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;
+  background:radial-gradient(60rem 36rem at 12% -8%, var(--glow-a), transparent 60%),
+             radial-gradient(50rem 32rem at 100% 18%, var(--glow-b), transparent 62%), var(--ground);
+  background-attachment:fixed;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.05;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>")}
+main{position:relative;max-width:580px;margin:0 auto;padding-block:16px 150px;display:flex;flex-direction:column;gap:20px}
+h1,h2,h3{margin:0;text-wrap:balance}
+h2{font-family:var(--serif);font-weight:600;font-size:1.6rem;line-height:1.15}
+p{margin:0}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.eyebrow{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.langs{display:flex;justify-content:flex-end;gap:2px}
+.langs button{font:500 .72rem var(--sans);letter-spacing:.14em;border:0;background:transparent;color:var(--muted);padding:6px 9px;border-radius:99px;cursor:pointer}
+.langs button[aria-pressed="true"]{color:var(--ink);background:var(--paper);box-shadow:0 0 0 1px var(--line)}
+
+/* hero */
+.hero{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding-block:6px 4px}
+.hero .ghost{position:absolute;top:-90px;left:50%;width:min(420px,95%);transform:translateX(-50%);opacity:.06;pointer-events:none}
+.mark{width:84px;height:auto}
+.word{font-family:var(--brand);font-weight:400;font-size:2.2rem;line-height:1;letter-spacing:.42em;margin:14px 0 0 .42em}
+/* chosen wordmark (font option 09): each I is drawn as a curled rose-gold lash */
+.word .li{position:relative;color:transparent}
+.word .li::after{content:"";position:absolute;left:calc(50% - .14em);bottom:.02em;width:.26em;height:.86em;transform:translateX(-50%);
+  background:var(--gold);-webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 30'><path d='M3.6 30Q3.8 14 9.4 .6Q5.6 14 6.2 30Z'/></svg>") center/contain no-repeat;
+  mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 30'><path d='M3.6 30Q3.8 14 9.4 .6Q5.6 14 6.2 30Z'/></svg>") center/contain no-repeat}
+.tag{display:flex;align-items:center;gap:12px;font-family:var(--brand);font-size:.7rem;font-weight:500;letter-spacing:.34em;color:var(--gold);text-transform:uppercase}
+.tag::before,.tag::after{content:"";width:26px;height:1px;background:var(--gold);opacity:.7}
+.welcome{margin-top:14px;font-family:var(--serif);font-size:1.45rem;font-style:italic;line-height:1.3;max-width:34ch}
+.welcome-sub{color:var(--muted);font-size:.95rem;font-weight:300;max-width:42ch}
+
+.card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:22px 20px;display:flex;flex-direction:column;gap:16px;
+  box-shadow:0 24px 60px -40px rgba(59,31,47,.4)}
+
+/* lash timeline tool */
+.dateRow{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.dateRow label{font-size:.9rem;color:var(--muted)}
+.dateRow input{font:500 .95rem var(--sans);color:var(--ink);background:var(--tint);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.stage{display:flex;gap:14px;align-items:flex-start;background:var(--gold-soft);border-radius:16px;padding:16px}
+.stage .day{flex:none;width:64px;height:64px;border-radius:50%;background:var(--paper);display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid var(--line)}
+.stage .day b{font-family:var(--serif);font-size:1.7rem;line-height:1}
+.stage .day small{font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.stage h3{font-size:1rem;font-weight:600}
+.stage p{color:var(--muted);font-size:.92rem}
+.track{position:relative;height:30px;margin-top:4px}
+.track .rail{position:absolute;left:0;right:0;top:12px;height:6px;border-radius:99px;
+  background:linear-gradient(90deg,var(--line) 0 9.5%, var(--gold-soft) 9.5% 66%, var(--gold) 66% 100%)}
+.track .dot{position:absolute;top:6px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--ink);border:3px solid var(--paper);box-shadow:0 0 0 1px var(--line);transition:left .4s ease}
+.ticks{position:relative;height:1.2em;font-size:.7rem;color:var(--muted);font-variant-numeric:tabular-nums}.ticks span{position:absolute;top:0;white-space:nowrap}.ticks span:nth-child(1){left:0}.ticks span:nth-child(2){left:66.7%;transform:translateX(-50%)}.ticks span:nth-child(3){right:0}
+.nextFill{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:14px}
+.nextFill span{font-size:.9rem;color:var(--muted)}
+.nextFill strong{font-family:var(--serif);font-size:1.35rem;font-weight:600;font-variant-numeric:lining-nums}
+
+/* do / don't */
+.glance{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.col{border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.col.ok{background:var(--ok-soft)} .col.no{background:var(--no-soft)}
+.col h3{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+.col.ok h3{color:var(--ok)} .col.no h3{color:var(--no)}
+.col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+.col li{display:flex;gap:9px;align-items:flex-start;font-size:.9rem;line-height:1.35}
+.col li svg{flex:none;width:22px;height:22px}
+.col.ok li svg{color:var(--ok)} .col.no li svg{color:var(--no)}
+
+/* phased steps */
+.phase{display:flex;flex-direction:column;gap:10px}
+.phase-h{display:flex;align-items:baseline;gap:10px}
+.phase-h .when{font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--gold)}
+.phase-h .rule{flex:1;height:1px;background:var(--line)}
+.step{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:center;padding:12px;border-radius:16px;background:var(--tint)}
+.ico{width:52px;height:52px;border-radius:50%;background:var(--paper);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--ink)}
+.ico svg{width:28px;height:28px}
+.step div{min-width:0}
+.step h3{font-size:.98rem;font-weight:600;line-height:1.3}
+.step p{font-size:.88rem;color:var(--muted);line-height:1.45;margin-top:2px}
+
+.reward{display:flex;gap:14px;align-items:center;border:1px dashed var(--gold);border-radius:16px;padding:16px;background:var(--paper)}
+.reward svg{flex:none;width:40px;height:40px;color:var(--gold)}
+.reward p{font-size:.92rem}
+.reward b{font-weight:600}
+
+.warn{border:1px solid var(--line);background:var(--warn-bg);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.warn h2{color:var(--warn);font-size:1.35rem;display:flex;gap:10px;align-items:center}
+.warn h2 svg{width:24px;height:24px;flex:none}
+.warn ul{margin:0;padding-left:1.15em;display:flex;flex-direction:column;gap:5px;font-size:.93rem}
+.contact{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;font-size:.9rem;color:var(--muted)}
+.phone{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center}
+.phone strong{color:var(--ink);font-family:var(--serif);font-size:1.45rem;font-weight:600;letter-spacing:.04em;user-select:all;font-variant-numeric:lining-nums tabular-nums}
+.copy{font:500 .74rem var(--sans);letter-spacing:.06em;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:99px;padding:5px 12px;cursor:pointer}
+footer{display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--muted);font-family:var(--brand);font-size:.7rem;letter-spacing:.26em;text-transform:uppercase}
+footer svg{width:28px;height:auto;opacity:.8}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--bar);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);
+  padding:12px max(16px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.bar a{display:flex;justify-content:center;align-items:center;gap:10px;max-width:580px;margin:0 auto;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:500;padding:15px;border-radius:14px}
+.bar a svg{width:20px;height:20px}
+@media (max-width:400px){ .glance{grid-template-columns:1fr} .word{font-size:1.9rem} }
+@media (prefers-reduced-motion:reduce){ .track .dot{transition:none} }
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ripsimi-mark" viewBox="-40 -40 80 80">
+    <path fill="var(--ink)" d="M-1 -0Q-0.5 -18.7 0 -34Q0.5 -18.7 1 0ZM-0.45 -18.3Q-4.27 -23 -7.36 -26.87Q-3.83 -23.4 0.45 -19.1ZM-0.45 -19.1Q3.83 -23.4 7.36 -26.87Q4.27 -23 0.45 -18.3ZM-0.45 -26.12Q-3.17 -29.59 -5.35 -32.47Q-2.72 -29.99 0.45 -26.92ZM-0.45 -26.92Q2.72 -29.99 5.35 -32.47Q3.17 -29.59 0.45 -26.12ZM-0.5 -0.87Q15.94 -9.78 29.44 -17Q16.44 -8.92 0.5 0.87ZM15.62 -9.54Q17.78 -15.2 19.59 -19.81Q18.35 -15.01 16.77 -9.16ZM16.32 -9.94Q22.17 -8.39 26.95 -7.06Q22.05 -7.8 16.07 -8.76ZM22.4 -13.45Q24.04 -17.54 25.44 -20.87Q24.61 -17.35 23.54 -13.07ZM23.09 -13.85Q27.33 -12.64 30.79 -11.6Q27.21 -12.05 22.84 -12.67ZM0.5 -0.87Q16.44 8.92 29.44 17Q15.94 9.78 -0.5 0.87ZM16.07 8.76Q22.05 7.8 26.95 7.06Q22.17 8.39 16.32 9.94ZM16.77 9.16Q18.35 15.01 19.59 19.81Q17.78 15.2 15.62 9.54ZM22.84 12.67Q27.21 12.05 30.79 11.6Q27.33 12.64 23.09 13.85ZM23.54 13.07Q24.61 17.35 25.44 20.87Q24.04 17.54 22.4 13.45ZM1 -0Q0.5 18.7 0 34Q-0.5 18.7 -1 0ZM0.45 18.3Q4.27 23 7.36 26.87Q3.83 23.4 -0.45 19.1ZM0.45 19.1Q-3.83 23.4 -7.36 26.87Q-4.27 23 -0.45 18.3ZM0.45 26.12Q3.17 29.59 5.35 32.47Q2.72 29.99 -0.45 26.92ZM0.45 26.92Q-2.72 29.99 -5.35 32.47Q-3.17 29.59 -0.45 26.12ZM0.5 0.87Q-15.94 9.78 -29.44 17Q-16.44 8.92 -0.5 -0.87ZM-15.62 9.54Q-17.78 15.2 -19.59 19.81Q-18.35 15.01 -16.77 9.16ZM-16.32 9.94Q-22.17 8.39 -26.95 7.06Q-22.05 7.8 -16.07 8.76ZM-22.4 13.45Q-24.04 17.54 -25.44 20.87Q-24.61 17.35 -23.54 13.07ZM-23.09 13.85Q-27.33 12.64 -30.79 11.6Q-27.21 12.05 -22.84 12.67ZM-0.5 0.87Q-16.44 -8.92 -29.44 -17Q-15.94 -9.78 0.5 -0.87ZM-16.07 -8.76Q-22.05 -7.8 -26.95 -7.06Q-22.17 -8.39 -16.32 -9.94ZM-16.77 -9.16Q-18.35 -15.01 -19.59 -19.81Q-17.78 -15.2 -15.62 -9.54ZM-22.84 -12.67Q-27.21 -12.05 -30.79 -11.6Q-27.33 -12.64 -23.09 -13.85ZM-23.54 -13.07Q-24.61 -17.35 -25.44 -20.87Q-24.04 -17.54 -22.4 -13.45Z"/>
+    <circle fill="var(--gold)" r="3.2"/>
+  </symbol>
+  <!-- pictograms: 24x24 line icons, stroke = currentColor -->
+  <symbol id="i-drop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5c3 4 5.5 7 5.5 10a5.5 5.5 0 0 1-11 0c0-3 2.5-6 5.5-10z"/><path d="M4 20 20 4"/></g></symbol>
+  <symbol id="i-steam" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M7 17c-1.5-2 1.5-3 0-5s1.5-3 0-5"/><path d="M12 17c-1.5-2 1.5-3 0-5s1.5-3 0-5"/><path d="M17 17c-1.5-2 1.5-3 0-5s1.5-3 0-5"/><path d="M4 20 20 4"/></g></symbol>
+  <symbol id="i-brush" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 20.5l8-8"/><ellipse cx="16" cy="8" rx="6" ry="2.8" transform="rotate(-45 16 8)"/><path d="M12.6 9.2l2.2 2.2M14.2 7.6l2.2 2.2M15.8 6l2.2 2.2M17.4 4.4l2.2 2.2"/></g></symbol>
+  <symbol id="i-foam" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="9" width="10" height="12" rx="2.5"/><path d="M10 9V6h4v3M14 6h3"/><circle cx="18.5" cy="3.5" r="1"/><circle cx="20.5" cy="6.5" r=".8"/></g></symbol>
+  <symbol id="i-oil" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c2.5 3.5 4.5 6 4.5 8.5a4.5 4.5 0 0 1-9 0C7.5 10 9.5 7.5 12 4z"/><path d="M10 13.5a2 2 0 0 0 2 2"/><path d="M4 20 20 4"/></g></symbol>
+  <symbol id="i-mascara" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6 18 15 9"/><path d="M15 9l3-3M14 6.5l1.5 1.5M16 4.5 17.5 6M17.5 8l1.5 1.5M19.5 6 21 7.5"/><path d="M3 21 21 3"/></g></symbol>
+  <symbol id="i-sleep" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="12" width="18" height="6" rx="3"/><path d="M8 9.5a3.5 3.5 0 1 0 4-4 3 3 0 0 1-4 4z"/></g></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13V6.5a1.5 1.5 0 0 1 3 0V12M11 11V5a1.5 1.5 0 0 1 3 0v6M14 11V6.5a1.5 1.5 0 0 1 3 0V14c0 3.5-2.5 6-5.5 6S6 18 5 15.5L4 13a1.4 1.4 0 0 1 2.4-1.3L8 13.5"/><path d="M3 21 21 3"/></g></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M9 14.5l2 2 4-4"/></g></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9.5"/></g></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></g></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 21.5 20h-19z"/><path d="M12 10v4.5M12 17.2v.1"/></g></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.6 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/><path d="M9 11.5c1 .8 2 1.2 3 1.2s2-.4 3-1.2"/></g></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></g></symbol>
+</svg>
+
+<main>
+  <div class="langs" role="group" aria-label="Language">
+    <button type="button" data-lang="vi">VI</button>
+    <button type="button" data-lang="en">EN</button>
+    <button type="button" data-lang="fi">FI</button>
+  </div>
+
+  <header class="hero">
+    <svg class="ghost" viewBox="0 0 80 80" aria-hidden="true"><use href="#ripsimi-mark"/></svg>
+    <svg class="mark" viewBox="0 0 80 80" role="img" aria-label="Ripsimi"><use href="#ripsimi-mark"/></svg>
+    <div class="word" aria-label="RIPSIMI">R<span class="li" aria-hidden="true">I</span>PS<span class="li" aria-hidden="true">I</span>M<span class="li" aria-hidden="true">I</span></div>
+    <div class="tag">Lash Studio · by Thao</div>
+    <p class="welcome" data-t="welcome"></p>
+    <p class="welcome-sub" data-t="welcomeSub"></p>
+  </header>
+
+  <!-- 1. Personal lash timeline -->
+  <section class="card" aria-labelledby="tl-h">
+    <span class="eyebrow" data-t="tlEyebrow"></span>
+    <h2 id="tl-h" data-t="tlTitle"></h2>
+    <div class="dateRow">
+      <label for="visit" data-t="tlDate"></label>
+      <input type="date" id="visit">
+    </div>
+    <div class="stage">
+      <div class="day"><b id="dayNum">0</b><small data-t="day"></small></div>
+      <div><h3 id="stageTitle"></h3><p id="stageText"></p></div>
+    </div>
+    <div>
+      <div class="track" aria-hidden="true"><div class="rail"></div><div class="dot" id="dot" style="left:0%"></div></div>
+      <div class="ticks"><span data-t="t0"></span><span data-t="t1"></span><span data-t="t2"></span></div>
+    </div>
+    <div class="nextFill"><span data-t="nextFill"></span><strong id="fillDate"></strong></div>
+  </section>
+
+  <!-- 2. At a glance -->
+  <section class="card" aria-labelledby="gl-h">
+    <span class="eyebrow" data-t="glEyebrow"></span>
+    <h2 id="gl-h" data-t="glTitle"></h2>
+    <div class="glance">
+      <div class="col ok"><h3 data-t="doH"></h3><ul id="doList"></ul></div>
+      <div class="col no"><h3 data-t="dontH"></h3><ul id="dontList"></ul></div>
+    </div>
+  </section>
+
+  <!-- 3. Step by step, by phase -->
+  <section class="card" aria-labelledby="st-h">
+    <span class="eyebrow" data-t="stEyebrow"></span>
+    <h2 id="st-h" data-t="stTitle"></h2>
+    <div id="phases" style="display:flex;flex-direction:column;gap:18px"></div>
+    <div class="reward"><svg aria-hidden="true"><use href="#i-heart"/></svg><p data-t="reward"></p></div>
+  </section>
+
+  <!-- 4. Warning -->
+  <section class="warn" aria-labelledby="wr-h">
+    <h2 id="wr-h"><svg aria-hidden="true"><use href="#i-alert"/></svg><span data-t="warnH"></span></h2>
+    <p data-t="warnIntro"></p>
+    <ul id="warnList"></ul>
+  </section>
+
+  <div class="contact">
+    <p data-t="contact"></p>
+    <div class="phone"><strong id="phone">+84 913 414 777</strong><button type="button" class="copy" id="copy" data-t="copy"></button></div>
+  </div>
+
+  <footer>
+    <svg viewBox="0 0 80 80" aria-hidden="true"><use href="#ripsimi-mark"/></svg>
+    Ripsimi Lash Studio by Thao
+  </footer>
+</main>
+
+<div class="bar"><a href="https://zalo.me/0913414777" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg><span data-t="book"></span></a></div>
+
+<script>
+const T = {
+  vi: {
+    welcome: "Bộ mi mới thật xinh! Giữ mi đẹp lâu chỉ cần vài thói quen nhỏ.",
+    welcomeSub: "Lưu trang này lại để xem khi cần. Mất chưa tới 2 phút.",
+    tlEyebrow: "Lịch mi của bạn", tlTitle: "Mi của bạn đang ở giai đoạn nào?", tlDate: "Ngày nối / dặm mi", day: "ngày",
+    t0: "Nối mi", t1: "2 tuần", t2: "3 tuần", nextFill: "Nên dặm mi trong khoảng",
+    stages: [
+      ["Keo đang khô", "Trong 24 giờ đầu, giữ mi thật khô và tránh hơi nóng để keo bám chắc."],
+      ["Gần xong rồi", "Hôm nay vẫn nên tránh sauna, xông hơi và hồ nước nóng."],
+      ["Giai đoạn đẹp nhất", "Mi đã ổn định. Chải mi mỗi sáng tối và rửa mi nhẹ nhàng 1–2 ngày một lần."],
+      ["Đến lúc dặm mi", "Mi thật đã thay một phần. Dặm bây giờ giúp mi đều và tiết kiệm hơn làm lại từ đầu."],
+      ["Mi đã thưa nhiều", "Đã hơn 3 tuần. Hẹn Thảo để dặm hoặc tháo mi an toàn, đừng tự gỡ."]
+    ],
+    glEyebrow: "Nhìn nhanh", glTitle: "Nên và không nên", doH: "Nên", dontH: "Không nên",
+    dos: [["i-brush", "Chải mi mỗi sáng và tối"], ["i-foam", "Rửa mi bằng bọt không dầu"], ["i-sleep", "Ngủ nằm ngửa"], ["i-cal", "Dặm sau 2–3 tuần"]],
+    donts: [["i-drop", "Để dính nước 24 giờ đầu"], ["i-steam", "Sauna, xông hơi 48 giờ đầu"], ["i-mascara", "Chuốt mascara, bấm mi"], ["i-hand", "Kéo, dụi hay tự tháo mi"]],
+    stEyebrow: "Từng bước", stTitle: "Chăm sóc theo thời gian",
+    phases: [
+      ["24 giờ đầu", [["i-drop", "Giữ mi khô hoàn toàn", "Rửa mặt tránh vùng mắt, không tắm nóng lâu. Keo cần thời gian để khô chắc."]]],
+      ["48 giờ đầu", [["i-steam", "Tránh hơi nóng", "Không sauna, phòng xông hơi hay hồ nước nóng. Hơi nóng làm keo yếu đi."]]],
+      ["Mỗi ngày", [
+        ["i-brush", "Chải mi sáng và tối", "Dùng cọ chải mi, chải từ giữa ra ngọn để mi luôn tơi và đều."],
+        ["i-foam", "Rửa mi 1–2 ngày một lần", "Dùng bọt rửa mi không dầu, rửa nhẹ rồi thấm khô. Mi sạch thì bền hơn."],
+        ["i-sleep", "Ngủ nằm ngửa", "Hạn chế úp mặt vào gối để mi không bị gãy, cong vẹo."]]],
+      ["Luôn luôn", [
+        ["i-oil", "Tránh sản phẩm có dầu quanh mắt", "Tẩy trang dầu và kem mắt nhiều dầu làm keo tan nhanh."],
+        ["i-mascara", "Không mascara, không bấm mi", "Mi nối đã đủ dày và cong, thêm mascara sẽ làm bết và rụng mi."],
+        ["i-hand", "Không kéo hay tự tháo mi", "Tự gỡ làm gãy và rụng cả mi thật. Hãy hẹn tháo tại tiệm."]]]
+    ],
+    reward: "<b>Làm đúng các bước trên</b>, mi của bạn giữ dày đẹp suốt 2–3 tuần và mỗi lần dặm nhanh hơn, nhẹ nhàng hơn.",
+    warnH: "Liên hệ ngay nếu", warnIntro: "Báo cho Thảo ngay khi có một trong các dấu hiệu sau:",
+    warn: ["Mắt hoặc mí sưng, đỏ, ngứa hay rát tăng dần sau 24–48 giờ.", "Chảy nước mắt nhiều hoặc mắt nhạy cảm với ánh sáng.", "Sưng nặng, đau hoặc nhìn mờ: đi khám bác sĩ mắt ngay."],
+    contact: "Đặt lịch hoặc hỏi Thảo qua Zalo", copy: "Sao chép số", copied: "Đã sao chép", book: "Đặt lịch dặm mi qua Zalo",
+    dateFmt: "vi-VN"
+  },
+  en: {
+    welcome: "Your new lashes look lovely! A few small habits keep them full for longer.",
+    welcomeSub: "Save this page to check whenever you need. It takes under 2 minutes.",
+    tlEyebrow: "Your lash timeline", tlTitle: "Where are your lashes today?", tlDate: "Date of your appointment", day: "day",
+    t0: "Set", t1: "2 weeks", t2: "3 weeks", nextFill: "Best time for your fill",
+    stages: [
+      ["Adhesive is curing", "For the first 24 hours keep your lashes completely dry and away from heat so the bond sets."],
+      ["Almost there", "Today, still skip the sauna, steam room and hot tub."],
+      ["Looking their best", "Your lashes are settled. Brush them morning and night and wash gently every 1–2 days."],
+      ["Time for a fill", "Some natural lashes have shed. A fill now keeps your set even and costs less than a full set."],
+      ["Lashes are sparse", "It has been over 3 weeks. Book Thao for a fill or a safe removal. Please don't pull them off."]
+    ],
+    glEyebrow: "At a glance", glTitle: "Do's and don'ts", doH: "Do", dontH: "Don't",
+    dos: [["i-brush", "Brush morning and night"], ["i-foam", "Wash with oil-free foam"], ["i-sleep", "Sleep on your back"], ["i-cal", "Fill every 2–3 weeks"]],
+    donts: [["i-drop", "Get them wet in the first 24 h"], ["i-steam", "Sauna or steam in the first 48 h"], ["i-mascara", "Mascara or lash curler"], ["i-hand", "Pull, rub or remove them"]],
+    stEyebrow: "Step by step", stTitle: "Care over time",
+    phases: [
+      ["First 24 hours", [["i-drop", "Keep lashes completely dry", "Wash around your eyes and skip long hot showers. The adhesive needs time to cure."]]],
+      ["First 48 hours", [["i-steam", "Avoid heat and steam", "No sauna, steam room or hot tub. Heat weakens the bond."]]],
+      ["Every day", [
+        ["i-brush", "Brush morning and night", "Use a spoolie from the middle to the tips to keep lashes fluffy and even."],
+        ["i-foam", "Wash every 1–2 days", "Use an oil-free lash foam, rinse gently and pat dry. Clean lashes last longer."],
+        ["i-sleep", "Sleep on your back", "Try not to press your face into the pillow so lashes don't bend or break."]]],
+      ["Always", [
+        ["i-oil", "No oily products near the eyes", "Oil cleansers and rich eye creams dissolve the adhesive."],
+        ["i-mascara", "No mascara, no curler", "Your extensions are already full and curled. Mascara clumps and loosens them."],
+        ["i-hand", "Never pull them off", "Removing them yourself breaks your natural lashes. Book a removal instead."]]]
+    ],
+    reward: "<b>Follow these steps</b> and your lashes stay full for 2–3 weeks, and every fill is quicker and more comfortable.",
+    warnH: "Contact us right away if", warnIntro: "Message Thao straight away if you notice any of these:",
+    warn: ["Swelling, redness, itching or burning of the eye or lid that gets worse after 24–48 hours.", "Heavy watering or sensitivity to light.", "Severe swelling, pain or blurred vision: see an eye doctor immediately."],
+    contact: "Book or ask Thao on Zalo", copy: "Copy number", copied: "Copied", book: "Book your fill on Zalo",
+    dateFmt: "en-GB"
+  },
+  fi: {
+    welcome: "Uudet ripsesi ovat ihanat! Muutamalla pienellä tavalla ne pysyvät tuuheina pidempään.",
+    welcomeSub: "Tallenna tämä sivu ja palaa siihen tarvittaessa. Lukeminen vie alle 2 minuuttia.",
+    tlEyebrow: "Ripsiesi aikajana", tlTitle: "Missä vaiheessa ripsesi ovat?", tlDate: "Käyntipäivä", day: "pv",
+    t0: "Laitto", t1: "2 viikkoa", t2: "3 viikkoa", nextFill: "Paras aika huollolle",
+    stages: [
+      ["Liima kuivuu", "Pidä ripset ensimmäiset 24 tuntia täysin kuivina ja poissa kuumuudesta."],
+      ["Melkein valmista", "Vältä tänään vielä saunaa, höyryhuonetta ja paljua."],
+      ["Kauneimmillaan", "Ripset ovat asettuneet. Harjaa aamuin illoin ja pese kevyesti 1–2 päivän välein."],
+      ["Huollon aika", "Osa omista ripsistä on vaihtunut. Huolto nyt pitää ripset tasaisina ja on edullisempi kuin uudet."],
+      ["Ripset ovat harvat", "Yli 3 viikkoa on kulunut. Varaa huolto tai turvallinen poisto Thaolta. Älä irrota itse."]
+    ],
+    glEyebrow: "Lyhyesti", glTitle: "Tee näin – vältä tätä", doH: "Tee", dontH: "Vältä",
+    dos: [["i-brush", "Harjaa aamuin illoin"], ["i-foam", "Pese öljyttömällä vaahdolla"], ["i-sleep", "Nuku selälläsi"], ["i-cal", "Huolto 2–3 viikon välein"]],
+    donts: [["i-drop", "Kastelua ensimmäiset 24 h"], ["i-steam", "Saunaa ensimmäiset 48 h"], ["i-mascara", "Ripsiväriä tai taivutinta"], ["i-hand", "Vetämistä tai hieromista"]],
+    stEyebrow: "Vaihe vaiheelta", stTitle: "Hoito ajan mittaan",
+    phases: [
+      ["Ensimmäiset 24 tuntia", [["i-drop", "Pidä ripset täysin kuivina", "Pese kasvot silmien ympäriltä ja vältä pitkiä kuumia suihkuja. Liima tarvitsee aikaa."]]],
+      ["Ensimmäiset 48 tuntia", [["i-steam", "Vältä kuumuutta ja höyryä", "Ei saunaa, höyryhuonetta eikä paljua. Sen jälkeen sauna korkeintaan kerran viikossa, löyly ei suoraan kasvoille."]]],
+      ["Joka päivä", [
+        ["i-brush", "Harjaa aamuin illoin", "Harjaa ripsiharjalla keskeltä kärkiin, niin ripset pysyvät kuohkeina."],
+        ["i-foam", "Pese 1–2 päivän välein", "Käytä öljytöntä ripsivaahtoa, huuhtele kevyesti ja taputtele kuivaksi."],
+        ["i-sleep", "Nuku selälläsi", "Vältä painamasta kasvoja tyynyyn, jotta ripset eivät taitu."]]],
+      ["Aina", [
+        ["i-oil", "Ei öljyisiä tuotteita silmille", "Öljypuhdistajat ja rasvaiset silmävoiteet liuottavat liiman."],
+        ["i-mascara", "Ei ripsiväriä, ei taivutinta", "Pidennykset ovat jo tuuheat ja kaarevat. Ripsiväri liimaa ne yhteen."],
+        ["i-hand", "Älä koskaan irrota itse", "Se katkaisee omat ripsesi. Varaa poisto hoitolasta."]]]
+    ],
+    reward: "<b>Näillä ohjeilla</b> ripset pysyvät tuuheina 2–3 viikkoa ja jokainen huolto on nopeampi ja mukavampi.",
+    warnH: "Ota heti yhteyttä, jos", warnIntro: "Laita viestiä Thaolle heti, jos huomaat jonkin näistä:",
+    warn: ["Silmän tai luomen turvotus, punoitus, kutina tai kirvely, joka pahenee 24–48 tunnin jälkeen.", "Runsas vuotaminen tai valonarkuus.", "Voimakas turvotus, kipu tai näön sumentuminen: hakeudu heti silmälääkärille."],
+    contact: "Varaa aika tai kysy Thaolta Zalossa", copy: "Kopioi numero", copied: "Kopioitu", book: "Varaa huolto Zalossa",
+    dateFmt: "fi-FI"
+  }
+};
+
+const $ = id => document.getElementById(id);
+const icon = id => `<svg aria-hidden="true"><use href="#${id}"/></svg>`;
+let lang = "vi";
+
+function li(iconId, text) {
+  const el = document.createElement("li");
+  el.innerHTML = icon(iconId);
+  const s = document.createElement("span"); s.textContent = text; el.appendChild(s);
+  return el;
+}
+
+function render() {
+  const t = T[lang];
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-t]").forEach(el => { if (t[el.dataset.t] !== undefined) el.textContent = t[el.dataset.t]; });
+  document.querySelector('[data-t="reward"]').innerHTML = t.reward;   // our own copy, contains <b>
+  const doL = $("doList"), dontL = $("dontList");
+  doL.textContent = ""; dontL.textContent = "";
+  t.dos.forEach(([i, s]) => doL.appendChild(li(i, s)));
+  t.donts.forEach(([i, s]) => dontL.appendChild(li(i, s)));
+  const ph = $("phases"); ph.textContent = "";
+  t.phases.forEach(([when, steps]) => {
+    const wrap = document.createElement("div"); wrap.className = "phase";
+    wrap.innerHTML = `<div class="phase-h"><span class="when"></span><span class="rule"></span></div>`;
+    wrap.querySelector(".when").textContent = when;
+    steps.forEach(([i, h, p]) => {
+      const st = document.createElement("div"); st.className = "step";
+      st.innerHTML = `<div class="ico">${icon(i)}</div><div><h3></h3><p></p></div>`;
+      st.querySelector("h3").textContent = h; st.querySelector("p").textContent = p;
+      wrap.appendChild(st);
+    });
+    ph.appendChild(wrap);
+  });
+  const wl = $("warnList"); wl.textContent = "";
+  t.warn.forEach(w => { const l = document.createElement("li"); l.textContent = w; wl.appendChild(l); });
+  document.querySelectorAll(".langs button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+  renderTimeline();
+}
+
+function isoToday() { const d = new Date(); d.setMinutes(d.getMinutes() - d.getTimezoneOffset()); return d.toISOString().slice(0, 10); }
+function parseISO(s) { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); }
+
+function renderTimeline() {
+  const t = T[lang];
+  const v = $("visit").value || isoToday();
+  const start = parseISO(v), now = parseISO(isoToday());
+  const days = Math.max(0, Math.round((now - start) / 86400000));
+  const idx = days < 1 ? 0 : days < 2 ? 1 : days < 14 ? 2 : days <= 21 ? 3 : 4;
+  $("dayNum").textContent = days;
+  $("stageTitle").textContent = t.stages[idx][0];
+  $("stageText").textContent = t.stages[idx][1];
+  $("dot").style.left = Math.min(100, days / 21 * 100) + "%";
+  const fmt = new Intl.DateTimeFormat(t.dateFmt, { day: "numeric", month: "numeric" });
+  const a = new Date(start); a.setDate(a.getDate() + 14);
+  const b = new Date(start); b.setDate(b.getDate() + 21);
+  $("fillDate").textContent = fmt.format(a) + " – " + fmt.format(b);
+}
+
+function initialLang() {
+  const h = location.hash.replace("#", "");
+  if (T[h]) return h;
+  try { const s = localStorage.getItem("ripsimi-lang"); if (T[s]) return s; } catch (e) {}
+  const n = (navigator.language || "vi").slice(0, 2);
+  return T[n] ? n : "vi";
+}
+
+lang = initialLang();
+$("visit").max = isoToday();
+try { const saved = localStorage.getItem("ripsimi-visit"); $("visit").value = saved || isoToday(); } catch (e) { $("visit").value = isoToday(); }
+render();
+
+document.querySelectorAll(".langs button").forEach(b => b.addEventListener("click", () => {
+  lang = b.dataset.lang; render();
+  try { localStorage.setItem("ripsimi-lang", lang); } catch (e) {}
+}));
+$("visit").addEventListener("change", () => {
+  if (!$("visit").value) $("visit").value = isoToday();
+  try { localStorage.setItem("ripsimi-visit", $("visit").value); } catch (e) {}
+  renderTimeline();
+});
+$("copy").addEventListener("click", e => {
+  const btn = e.currentTarget;
+  navigator.clipboard.writeText("+84913414777").then(() => {
+    btn.textContent = T[lang].copied;
+    setTimeout(() => { btn.textContent = T[lang].copy; }, 1500);
+  }).catch(() => {
+    const r = document.createRange(); r.selectNodeContents($("phone"));
+    const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+  });
+});
+</script>
+</body>
+</html>
